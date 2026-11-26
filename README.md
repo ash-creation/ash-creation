@@ -83,11 +83,7 @@
 <br/>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/projects?username=ash-creation&repos=ash-creation/secureflow,ash-creation/ash-creation.github.io&theme=github-dark&mode=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=ash-creation&repos=ash-creation/secureflow,ash-creation/ash-creation.github.io&theme=github-dark&mode=light" />
-    <img src="https://www.gitskins.com/api/section/projects?username=ash-creation&repos=ash-creation/secureflow,ash-creation/ash-creation.github.io&theme=github-dark" alt="Selected Repositories" width="100%" />
-  </picture>
+  <img src="./projects.svg" alt="Featured Repositories" width="100%" />
 </div>
 
 ---
